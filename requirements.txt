@@ -1,0 +1,13 @@
+streamlit
+fastapi
+uvicorn
+pandas
+numpy
+google-generativeai
+faiss-cpu
+sentence-transformers
+pymupdf
+pypdf
+python-dotenv
+python-multipart
+requests
